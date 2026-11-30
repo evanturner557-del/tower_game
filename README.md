@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [iamkun/tower_game](https://github.com/iamkun/tower_game). Original LICENSE and credits retained.
+
 [![LICENSE](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 English | [简体中文](./README.zh-CN.md)
